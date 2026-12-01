@@ -270,16 +270,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
 </footer>
 
-<!-- ===== HIER BEARBEITEN: News und Infos =====
-  News: neue Einträge ganz oben in die Liste NEWS einfügen (neueste zuerst).
-  Aufbau: { datum: "TT.MM.JJJJ", titel: "...", text: "...", titel_en: "...", text_en: "...", wichtig: true oder false }
-  titel_en und text_en sind die englischen Texte. Fehlen sie, wird auch auf Englisch der deutsche Text angezeigt.
-  Optional: link: "https://..." zeigt einen Mehr-Link an. Zwischen den Einträgen steht ein Komma.
-  Die erste News mit wichtig: true erscheint zusätzlich als Streifen ganz oben auf der Seite.
-  Infos: Einträge in der Liste INFOS mit { titel: "...", text: "...", titel_en: "...", text_en: "..." }. Ist die Liste leer, wird der Bereich ausgeblendet. -->
+
 <script>
 var NEWS = [
-  { datum: "01.12.2026", titel: "Serverstart am Samstag, 12.12.2026", text: "AstralSMP startet am Samstag, den 12.12.2026.", titel_en: "Server launch on Saturday, 12 December 2026", text_en: "AstralSMP launches on Saturday, 12 December 2026.", wichtig: true },
+  { datum: "01.12.2026", titel: "Serverstart am Samstag, 12.12.2026", text: "AstralSMP startet am Samstag, den 12.12.2026 Für mehr Informationen Joine dem Discord.", titel_en: "Server launch on Saturday, 12 December 2026 for more Informations join The discord", text_en: "AstralSMP launches on Saturday, 12 December 2026.", wichtig: true },
   { datum: "22.11.2026", titel: "Server-Release gegen Anfang Dezember", text: "Der Release von AstralSMP ist gegen Anfang Dezember geplant.", titel_en: "Server release around the beginning of December", text_en: "The release of AstralSMP is planned for around the beginning of December.", wichtig: false }
 ];
 var INFOS = [
